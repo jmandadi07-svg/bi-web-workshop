@@ -29,3 +29,33 @@
     background-color: bisque;
     cursor: pointer;
 }
+
+#navbar {
+    /*display: flex;*/
+    text-align: center;
+
+    justify-content: space-around;
+    background-color: white;
+    padding: 15px;
+    background-color: burlywood;
+    border-style: solid;
+    margin-bottom: 50px;
+}
+
+#navbar a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding-left: 50px;
+
+
+}
+
+#navbar a:hover {
+    color: blue;
+}
+
+body {
+    margin: 0;
+    background-color: rgba(34, 120, 169, 0.93);
+}
