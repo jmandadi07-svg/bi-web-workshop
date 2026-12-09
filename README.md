@@ -1,4 +1,3 @@
-# bi-web-workshop
 # BI Web Workshop
 
 A full-stack web development workshop project built with **HTML, CSS, vanilla JavaScript**, and a **Node.js + Express** backend.
